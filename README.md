@@ -2,4 +2,3 @@ Code, Dataset, and Technical Appendix for paper "Multilingual Mathematical Reaso
 
 Arxiv Link to paper: https://arxiv.org/abs/2412.18415
 
-Detailed ReadMe releasing soon.
